@@ -2,7 +2,7 @@
 
 Data Scientist at Provenance and M.A. Economics student at the Delhi School of Economics. I work on demand forecasting and econometric modelling with large survey datasets, using Python and SQL.
 
-**Skills:** Python (pandas, NumPy, scikit-learn) · SQL (MySQL, PostgreSQL) · R · EViews · Power BI · Tableau
+**Skills:** Python (pandas, NumPy, scikit-learn, XGBoost) · SQL (MySQL, PostgreSQL) · R · EViews · Power BI · Tableau
 
 ## Work at Provenance (2026 - present)
 
@@ -17,6 +17,7 @@ Code and data are company-owned and not shared here. This is a summary for refer
 
 | Project | What it shows |
 |---|---|
+| [Credit Card Fraud Detection](https://github.com/Akshiti2003/credit-card-fraud-detection) | Logistic regression, random forest, XGBoost; PR-AUC, KS, gains table, cost-based threshold |
 | [Indian Wheat Demand Projection](https://github.com/Akshiti2003/indian-wheat-demand-trend-analysis) | NSSO and Census data, CAGR projections, rural and urban demand to 2025-26 |
 | [Migration and Household Demand](https://github.com/Akshiti2003/migration-demand-systems) | LES and AIDS demand systems on NSSO household microdata |
 | [US Rates Time Series](https://github.com/Akshiti2003/time-series-term-paper-) | Unit root tests, structural breaks, ARIMA |
