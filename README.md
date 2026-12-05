@@ -4,6 +4,15 @@ Data Scientist at Provenance and M.A. Economics student at the Delhi School of E
 
 **Skills:** Python (pandas, NumPy, scikit-learn) · SQL (MySQL, PostgreSQL) · R · EViews · Power BI · Tableau
 
+## Work at Provenance (2026 - present)
+
+Code and data are company-owned and not shared here. This is a summary for reference.
+
+- **India food demand forecasting model:** a household demand system (QUAIDS) estimated on NSS survey microdata, validated against published results and back-tested, forecasting national demand for rice, wheat and pulses
+- **Rice commodity balance model:** combines supply data with household consumption and state-level population to separate household demand from other uses
+- **Dashboards:** React and Node.js (Express) front ends for both models, with forecast, scenario and state-level views, live on the company's crop intelligence platform
+- **Stack:** Python (pandas, NumPy, SQLAlchemy), MySQL, React, Node.js
+
 ## Projects
 
 | Project | What it shows |
